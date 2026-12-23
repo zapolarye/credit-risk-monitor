@@ -1,0 +1,10 @@
+.venv/
+.cache/
+runtime/
+.env
+data/raw/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+outputs/credit_risk_dashboard.zip

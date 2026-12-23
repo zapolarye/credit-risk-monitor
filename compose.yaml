@@ -1,0 +1,17 @@
+services:
+  superset:
+    image: apache/superset:5.0.0
+    environment:
+      SUPERSET_CONFIG_PATH: /app/risk/deploy/superset_config.py
+      SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY:?Create .env with start.sh}
+      SUPERSET_ADMIN_PASSWORD: ${SUPERSET_ADMIN_PASSWORD:?Create .env with start.sh}
+      FLASK_APP: superset
+    ports:
+      - "127.0.0.1:8089:8088"
+    volumes:
+      - superset_home:/app/superset_home
+      - ./deploy:/app/risk/deploy:ro
+      - ./outputs:/app/risk/outputs:ro
+    command: ["/bin/sh", "/app/risk/deploy/init.sh"]
+volumes:
+  superset_home:
