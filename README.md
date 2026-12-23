@@ -6,9 +6,15 @@
 
 > Самостоятельный портфолио-кейс на исторических открытых данных.
 
+**Ключевой результат:** из 3 130 клиентов с просрочкой ≥2 месяцев 69,55% допустили дефолт в следующем месяце. Максимальная доля и максимальное число дефолтов приходятся на разные сегменты лимита. 13/13 SQL-проверок прошли.
+
 ![Superset dashboard — portfolio overview and KPI](assets/superset-overview.png)
 
+<details>
+<summary>Матрица переходов и сегменты кредитного риска</summary>
+
 ![Superset dashboard — migration matrix and credit risk segments](assets/superset-risk-details.png)
+</details>
 
 *Скриншоты реального дашборда Apache Superset, запущенного на macOS через Docker Desktop. Все 12 виджетов отображаются; значения KPI сверены с SQL-агрегатами.*
 
