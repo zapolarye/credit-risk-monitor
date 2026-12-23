@@ -6,9 +6,11 @@
 
 > Самостоятельный портфолио-кейс на исторических открытых данных.
 
-![Credit risk static preview from verified warehouse aggregates](assets/risk-preview.png)
+![Superset dashboard — portfolio overview and KPI](assets/superset-overview.png)
 
-*Это статическое превью из проверенных SQL-агрегатов, не скриншот интерфейса Superset. Готовый дашборд Superset импортирован и его 12 запросов проверены.*
+![Superset dashboard — migration matrix and credit risk segments](assets/superset-risk-details.png)
+
+*Скриншоты реального дашборда Apache Superset, запущенного на macOS через Docker Desktop. Все 12 виджетов отображаются; значения KPI сверены с SQL-агрегатами.*
 
 ## 01 · Бизнес-задача
 
@@ -59,7 +61,7 @@ flowchart LR
 
 - **13/13 SQL-проверок:** уникальность, полнота, допустимые статусы, 180K строк клиент-месяц, 150K переходов, сверка 6 636 дефолтов, контроль знаменателей roll rate.
 - **Superset:** установлен Apache Superset 5.0.0, создана локальная метабаза, dashboard bundle импортирован; 12/12 запросов к собственному REST API ответили HTTP 200 с непустыми данными. [Результаты](outputs/superset_query_validation.json).
-- Ограничение: визуальное отображение всего дашборда в браузере и сам Docker-запуск на macOS пока не подтверждены. Превью выше построено из тех же агрегатов, а не сфабриковано как скриншот продукта.
+- **macOS:** запуск через Docker Desktop и визуальное отображение 12 виджетов подтверждены; значения KPI совпадают с проверенными SQL-агрегатами. Взаимодействие с фильтром месяца отдельно не тестировалось.
 
 ## 05 · Запуск на Mac
 
