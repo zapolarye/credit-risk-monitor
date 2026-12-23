@@ -4,7 +4,7 @@
 
 [Data model and metrics](docs/metrics.md) · [SQL models](sql/02_marts.sql) · [Quality checks](outputs/quality_checks.csv) · [Superset import bundle](outputs/credit_risk_dashboard_docker.zip)
 
-> Самостоятельный портфолио-кейс на исторических открытых данных, не работа в банке и не модель для принятия кредитных решений.
+> Самостоятельный портфолио-кейс на исторических открытых данных.
 
 ![Credit risk static preview from verified warehouse aggregates](assets/risk-preview.png)
 
