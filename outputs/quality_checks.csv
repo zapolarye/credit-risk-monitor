@@ -1,0 +1,14 @@
+check_name,failures
+unique_client_key,0
+raw_rows_expected,0
+no_invalid_limit_or_target,0
+monthly_fact_rows_expected,0
+unique_client_month,0
+monthly_status_domain,0
+payments_nonnegative,0
+transition_rows_expected,0
+transition_month_totals,0
+default_reconciliation,0
+stage_total_reconciliation,0
+limit_total_reconciliation,0
+roll_matrix_cohort_reconciliation,0

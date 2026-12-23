@@ -1,0 +1,5 @@
+stage,stage_id,clients,defaults,positive_bill_ntd,credit_limit_ntd
+0 · No positive delay,0,23182,3207,1239659365,4139923680
+1 · 1 month,1,3688,1252,100683748,548760000
+2 · 2 months,2,2667,1844,173056954,297356000
+3 · 3+ months,3,463,333,23981190,38490000

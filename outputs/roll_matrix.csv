@@ -1,0 +1,73 @@
+month,from_stage,from_stage_id,to_stage,to_stage_id,transitions,from_clients
+2005-05-01,0 · No positive delay,0,0 · No positive delay,0,26059,26921
+2005-05-01,0 · No positive delay,0,2 · 2 months,2,862,26921
+2005-05-01,0 · No positive delay,0,1 · 1 month,1,0,26921
+2005-05-01,0 · No positive delay,0,3 · 3+ months,3,0,26921
+2005-05-01,2 · 2 months,2,0 · No positive delay,0,930,2766
+2005-05-01,2 · 2 months,2,2 · 2 months,2,1702,2766
+2005-05-01,2 · 2 months,2,1 · 1 month,1,0,2766
+2005-05-01,2 · 2 months,2,3 · 3+ months,3,134,2766
+2005-05-01,3 · 3+ months,3,0 · No positive delay,0,43,313
+2005-05-01,3 · 3+ months,3,2 · 2 months,2,62,313
+2005-05-01,3 · 3+ months,3,1 · 1 month,1,0,313
+2005-05-01,3 · 3+ months,3,3 · 3+ months,3,208,313
+2005-06-01,0 · No positive delay,0,0 · No positive delay,0,25777,27032
+2005-06-01,0 · No positive delay,0,2 · 2 months,2,1254,27032
+2005-06-01,0 · No positive delay,0,1 · 1 month,1,1,27032
+2005-06-01,0 · No positive delay,0,3 · 3+ months,3,0,27032
+2005-06-01,2 · 2 months,2,0 · No positive delay,0,689,2626
+2005-06-01,2 · 2 months,2,2 · 2 months,2,1805,2626
+2005-06-01,2 · 2 months,2,1 · 1 month,1,1,2626
+2005-06-01,2 · 2 months,2,3 · 3+ months,3,131,2626
+2005-06-01,3 · 3+ months,3,0 · No positive delay,0,24,342
+2005-06-01,3 · 3+ months,3,2 · 2 months,2,100,342
+2005-06-01,3 · 3+ months,3,1 · 1 month,1,0,342
+2005-06-01,3 · 3+ months,3,3 · 3+ months,3,218,342
+2005-07-01,0 · No positive delay,0,0 · No positive delay,0,24866,26490
+2005-07-01,0 · No positive delay,0,2 · 2 months,2,1623,26490
+2005-07-01,0 · No positive delay,0,1 · 1 month,1,1,26490
+2005-07-01,0 · No positive delay,0,3 · 3+ months,3,0,26490
+2005-07-01,1 · 1 month,1,0 · No positive delay,0,0,2
+2005-07-01,1 · 1 month,1,2 · 2 months,2,0,2
+2005-07-01,1 · 1 month,1,1 · 1 month,1,2,2
+2005-07-01,1 · 1 month,1,3 · 3+ months,3,0,2
+2005-07-01,2 · 2 months,2,0 · No positive delay,0,894,3159
+2005-07-01,2 · 2 months,2,2 · 2 months,2,2060,3159
+2005-07-01,2 · 2 months,2,1 · 1 month,1,1,3159
+2005-07-01,2 · 2 months,2,3 · 3+ months,3,204,3159
+2005-07-01,3 · 3+ months,3,0 · No positive delay,0,27,349
+2005-07-01,3 · 3+ months,3,2 · 2 months,2,136,349
+2005-07-01,3 · 3+ months,3,1 · 1 month,1,0,349
+2005-07-01,3 · 3+ months,3,3 · 3+ months,3,186,349
+2005-08-01,0 · No positive delay,0,0 · No positive delay,0,24286,25787
+2005-08-01,0 · No positive delay,0,2 · 2 months,2,1479,25787
+2005-08-01,0 · No positive delay,0,1 · 1 month,1,22,25787
+2005-08-01,0 · No positive delay,0,3 · 3+ months,3,0,25787
+2005-08-01,1 · 1 month,1,0 · No positive delay,0,0,4
+2005-08-01,1 · 1 month,1,2 · 2 months,2,0,4
+2005-08-01,1 · 1 month,1,1 · 1 month,1,4,4
+2005-08-01,1 · 1 month,1,3 · 3+ months,3,0,4
+2005-08-01,2 · 2 months,2,0 · No positive delay,0,1225,3819
+2005-08-01,2 · 2 months,2,2 · 2 months,2,2302,3819
+2005-08-01,2 · 2 months,2,1 · 1 month,1,2,3819
+2005-08-01,2 · 2 months,2,3 · 3+ months,3,290,3819
+2005-08-01,3 · 3+ months,3,0 · No positive delay,0,51,390
+2005-08-01,3 · 3+ months,3,2 · 2 months,2,146,390
+2005-08-01,3 · 3+ months,3,1 · 1 month,1,0,390
+2005-08-01,3 · 3+ months,3,3 · 3+ months,3,193,390
+2005-09-01,0 · No positive delay,0,0 · No positive delay,0,22735,25562
+2005-09-01,0 · No positive delay,0,2 · 2 months,2,991,25562
+2005-09-01,0 · No positive delay,0,1 · 1 month,1,1836,25562
+2005-09-01,0 · No positive delay,0,3 · 3+ months,3,0,25562
+2005-09-01,1 · 1 month,1,0 · No positive delay,0,0,28
+2005-09-01,1 · 1 month,1,2 · 2 months,2,0,28
+2005-09-01,1 · 1 month,1,1 · 1 month,1,28,28
+2005-09-01,1 · 1 month,1,3 · 3+ months,3,0,28
+2005-09-01,2 · 2 months,2,0 · No positive delay,0,392,3927
+2005-09-01,2 · 2 months,2,2 · 2 months,2,1591,3927
+2005-09-01,2 · 2 months,2,1 · 1 month,1,1672,3927
+2005-09-01,2 · 2 months,2,3 · 3+ months,3,272,3927
+2005-09-01,3 · 3+ months,3,0 · No positive delay,0,55,483
+2005-09-01,3 · 3+ months,3,2 · 2 months,2,85,483
+2005-09-01,3 · 3+ months,3,1 · 1 month,1,152,483
+2005-09-01,3 · 3+ months,3,3 · 3+ months,3,191,483
